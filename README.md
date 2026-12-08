@@ -1,4 +1,4 @@
 Alexander Ruhwinkel
 ====================
 
-I'am coding like a wiener.
+Coding like a wiener.
